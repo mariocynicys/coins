@@ -6184,20 +6184,11 @@
         "derivation_path": "m/44'/177'",
         "electrum": [
             {
-                "url": "electrum1.btcz.rocks:50002",
+                "url": "electrum3.btcz.rocks:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
@@ -15885,10 +15876,6 @@
             {
                 "url": "electrum1.netseed.net:50002",
                 "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.netseed.net:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -25029,11 +25016,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:20052",
                 "protocol": "SSL"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -25090,11 +25072,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:20052",
                 "protocol": "SSL"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -33390,55 +33367,6 @@
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
     },
-    "TKL": {
-        "coin": "TKL",
-        "type": "Smart Chain",
-        "name": "Tokel",
-        "coinpaprika_id": "tkl-tokel",
-        "coingecko_id": "tokel",
-        "livecoinwatch_id": "TKL",
-        "explorer_url": "https://explorer.tokel.io/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "TOKEL",
-        "fname": "Tokel",
-        "is_privacy_coin": true,
-        "rpcport": 29405,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [
-            {
-                "url": "1.eu.tokel.electrum.dexstats.info:11077",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "chmex@dexstats.info"
-                    },
-                    {
-                        "discord": "chmex#0686"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
     "TON-ERC20": {
         "coin": "TON-ERC20",
         "type": "ERC-20",
@@ -40260,6 +40188,10 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
+                "url": "https://plasma.api.onfinality.io/public",
+                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://plasma.gateway.tenderly.co"
             },
             {
@@ -42114,76 +42046,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "ZEC": {
-        "coin": "ZEC",
-        "type": "UTXO",
-        "name": "Zcash",
-        "coinpaprika_id": "zec-zcash",
-        "coingecko_id": "zcash",
-        "livecoinwatch_id": "ZEC",
-        "explorer_url": "https://blockchair.com/zcash/",
-        "explorer_tx_url": "transaction/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": true,
-        "sign_message_prefix": "Zcash Signed Message:\n",
-        "fname": "Zcash",
-        "is_privacy_coin": true,
-        "rpcport": 8232,
-        "taddr": 28,
-        "pubtype": 184,
-        "p2shtype": 189,
-        "wiftype": 128,
-        "segwit": true,
-        "txversion": 4,
-        "overwintered": 1,
-        "version_group_id": "0x892f2085",
-        "consensus_branch_id": "0x37a5165b",
-        "txfee": 70000,
-        "mm2": 1,
-        "required_confirmations": 3,
-        "avg_blocktime": 75,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/133'",
-        "trezor_coin": "Zcash",
-        "links": {
-            "github": "https://github.com/zcash/zcash",
-            "homepage": "https://z.cash"
-        },
-        "electrum": [
-            {
-                "url": "zec.electrum1.cipig.net:20058",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            },
-            {
-                "url": "zec.electrum2.cipig.net:20058",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "cipi@komodoplatform.com"
-                    },
-                    {
-                        "discord": "cipi#4502"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "ZEC"
     },
     "ZER": {
         "coin": "ZER",
