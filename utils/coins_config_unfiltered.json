@@ -7050,38 +7050,20 @@
         "derivation_path": "m/44'/177'",
         "electrum": [
             {
-                "url": "electrum1.btcz.rocks:50002",
+                "url": "electrum3.btcz.rocks:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
             {
-                "url": "electrum1.btcz.rocks:50004",
+                "url": "electrum3.btcz.rocks:50004",
                 "protocol": "WSS",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
@@ -9593,32 +9575,8 @@
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
-        "electrum": [
-            {
-                "url": "v2.cryptocollider.com:10001",
-                "contact": [
-                    {
-                        "email": "electrumx@cryptocollider.com"
-                    },
-                    {
-                        "discord": "collider#6160"
-                    }
-                ],
-                "protocol": "TCP"
-            },
-            {
-                "url": "v2.cryptocollider.com:5001",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "electrumx@cryptocollider.com"
-                    },
-                    {
-                        "discord": "collider#6160"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "CLP-BEP20": {
@@ -11641,40 +11599,16 @@
         "derivation_path": "m/44'/18'",
         "electrum": [
             {
-                "url": "electrum1.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50001",
+                "protocol": "TCP"
             },
             {
-                "url": "electrum1.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50002",
+                "protocol": "SSL"
             },
             {
-                "url": "electrum2.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50003",
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -13291,23 +13225,6 @@
             },
             {
                 "url": "electrumx1.mydogecoin.fun:60003",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrumx2.mydogecoin.fun:60001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@mydogecoin.fun"
-                    }
-                ]
-            },
-            {
-                "url": "electrumx2.mydogecoin.fun:60002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrumx2.mydogecoin.fun:60003",
                 "protocol": "WSS"
             }
         ],
@@ -18695,18 +18612,6 @@
             {
                 "url": "electrum1.netseed.net:50003",
                 "protocol": "WSS"
-            },
-            {
-                "url": "electrum2.netseed.net:50001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "electrum2.netseed.net:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.netseed.net:50003",
-                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -20816,23 +20721,6 @@
             {
                 "url": "electrumx1.hypercoin.network:50003",
                 "protocol": "WSS"
-            },
-            {
-                "url": "electrumx2.hypercoin.network:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@hypercoin.network"
-                    }
-                ]
-            },
-            {
-                "url": "electrumx2.hypercoin.network:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrumx2.hypercoin.network:50003",
-                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/"
@@ -20872,8 +20760,53 @@
             "github": "https://github.com/HTHcoin/helpthehomelesscoin",
             "homepage": "https://hth.foundation"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "electrum.hth.foundation:50001",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "electrum.hth.foundation:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrum.hth.foundation:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "HYPE": {
@@ -28361,10 +28294,6 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
-                "url": "https://rpc.api.moonriver.moonbeam.network",
-                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -29253,15 +29182,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:30052",
                 "protocol": "WSS"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -29326,15 +29246,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:30052",
                 "protocol": "WSS"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -46239,6 +46150,10 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
+                "url": "https://plasma.api.onfinality.io/public",
+                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://plasma.gateway.tenderly.co"
             },
             {
@@ -46297,14 +46212,6 @@
             {
                 "url": "electrumx.primecoin.org:50001",
                 "protocol": "TCP"
-            },
-            {
-                "url": "electrumx.xpm.systems:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrumx.xpm.systems:50004",
-                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/"

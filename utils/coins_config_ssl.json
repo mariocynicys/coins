@@ -6184,20 +6184,11 @@
         "derivation_path": "m/44'/177'",
         "electrum": [
             {
-                "url": "electrum1.btcz.rocks:50002",
+                "url": "electrum3.btcz.rocks:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
@@ -8171,41 +8162,6 @@
         ],
         "explorer_block_url": "block/"
     },
-    "CLC": {
-        "coin": "CLC",
-        "type": "Smart Chain",
-        "name": "Collider Coin",
-        "coinpaprika_id": "clc-collider-coin",
-        "coingecko_id": "",
-        "livecoinwatch_id": "",
-        "explorer_url": "https://clc.explorer.dexstats.info/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "CLC",
-        "fname": "Collider Coin",
-        "rpcport": 31034,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [],
-        "explorer_block_url": "block/"
-    },
     "CLP-BEP20": {
         "coin": "CLP-BEP20",
         "type": "BEP-20",
@@ -9913,22 +9869,8 @@
         "derivation_path": "m/44'/18'",
         "electrum": [
             {
-                "url": "electrum1.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50002",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -11063,10 +11005,6 @@
         "electrum": [
             {
                 "url": "electrumx1.mydogecoin.fun:60002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrumx2.mydogecoin.fun:60002",
                 "protocol": "SSL"
             }
         ],
@@ -15885,10 +15823,6 @@
             {
                 "url": "electrum1.netseed.net:50002",
                 "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.netseed.net:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -17815,10 +17749,63 @@
             {
                 "url": "electrumx1.hypercoin.network:50002",
                 "protocol": "SSL"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "HTH": {
+        "coin": "HTH",
+        "type": "UTXO",
+        "name": "Help The Homeless",
+        "coinpaprika_id": "hth-help-the-homeless-coin",
+        "coingecko_id": "",
+        "livecoinwatch_id": "HTH",
+        "explorer_url": "https://explorer.hthcoin.r4nd0m.us/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "HomelessCoin Signed Message:\n",
+        "fname": "Help The Homeless",
+        "is_privacy_coin": true,
+        "rpcport": 9998,
+        "pubtype": 100,
+        "p2shtype": 40,
+        "wiftype": 228,
+        "txfee": 10000,
+        "dust": 5460,
+        "mm2": 1,
+        "required_confirmations": 2,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/231'",
+        "links": {
+            "github": "https://github.com/HTHcoin/helpthehomelesscoin",
+            "homepage": "https://hth.foundation"
+        },
+        "electrum": [
+            {
+                "url": "electrum.hth.foundation:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
             },
             {
-                "url": "electrumx2.hypercoin.network:50002",
-                "protocol": "SSL"
+                "url": "electrumx.wattxchange.app:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -24321,10 +24308,6 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
-                "url": "https://rpc.api.moonriver.moonbeam.network",
-                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -25029,11 +25012,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:20052",
                 "protocol": "SSL"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -25090,11 +25068,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:20052",
                 "protocol": "SSL"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -40260,6 +40233,10 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
+                "url": "https://plasma.api.onfinality.io/public",
+                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://plasma.gateway.tenderly.co"
             },
             {
@@ -40306,12 +40283,7 @@
             "github": "https://github.com/primecoin/primecoin",
             "homepage": "https://primecoin.io"
         },
-        "electrum": [
-            {
-                "url": "electrumx.xpm.systems:50002",
-                "protocol": "SSL"
-            }
-        ],
+        "electrum": [],
         "explorer_block_url": "block/"
     },
     "XRG": {
