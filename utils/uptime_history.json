@@ -281,7 +281,8 @@
         "1792993807": "online"
       },
       "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
-        "1797307036": "online"
+        "1797307036": "online",
+        "1798260815": "offline"
       },
       "wss://avalanche.drpc.org": {
         "1792993807": "online",
@@ -1229,6 +1230,34 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum1.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
         "electrum3.btcz.rocks:50002": {
           "contact": [
             {
@@ -1245,22 +1274,28 @@
         }
       },
       "electrum1.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum1.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum2.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum2.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum3.btcz.rocks:50002": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1798260815": "online"
       },
       "electrum3.btcz.rocks:50004": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1798260815": "online"
       },
       "electrum4.btcz.rocks:50002": {
         "1792993807": "online"
@@ -1909,7 +1944,8 @@
   "CLC": {
     "all": {
       "1792993807": "offline",
-      "1797011372": "online"
+      "1797011372": "online",
+      "1798260815": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -1946,11 +1982,13 @@
       },
       "v2.cryptocollider.com:10001": {
         "1792993807": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1798260815": "offline"
       },
       "v2.cryptocollider.com:5001": {
         "1792993807": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1798260815": "offline"
       },
       "v2.cryptocollider.com:8443": {
         "1792993807": "offline"
@@ -2396,6 +2434,34 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "electrum1.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum1.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
         }
       },
       "dgc-ex-four.ewmci.online:50001": {
@@ -2417,28 +2483,35 @@
         "1792993807": "offline"
       },
       "electrum1.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798260815": "offline"
       },
       "electrum1.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798260815": "offline"
       },
       "electrum2.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798260815": "offline"
       },
       "electrum2.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798260815": "offline"
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798260815": "online"
       },
       "electrumx.dgc.ewmcx.org:50002": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798260815": "online"
       },
       "electrumx.dgc.ewmcx.org:50003": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798260815": "online"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
@@ -3744,13 +3817,16 @@
         "1792993807": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
@@ -3919,6 +3995,15 @@
       "1792993807": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx2.hypercoin.network:50001": {
+          "contact": [
+            {
+              "email": "support@hypercoin.network"
+            }
+          ]
+        }
+      },
       "electrumx1.hypercoin.network:50001": {
         "1792993807": "online"
       },
@@ -3929,13 +4014,16 @@
         "1792993807": "online"
       },
       "electrumx2.hypercoin.network:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrumx2.hypercoin.network:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrumx2.hypercoin.network:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
@@ -3944,7 +4032,8 @@
       "1792993807": "online",
       "1793203949": "offline",
       "1793312302": "online",
-      "1793516861": "offline"
+      "1793516861": "offline",
+      "1798260815": "online"
     },
     "by_server": {
       "_metadata": {
@@ -3988,31 +4077,36 @@
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798260815": "online"
       },
       "electrum.hth.foundation:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798260815": "online"
       },
       "electrum.hth.foundation:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798260815": "online"
       },
       "electrumx.wattxchange.app:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798260815": "online"
       },
       "electrumx.wattxchange.app:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798260815": "online"
       }
     }
   },
@@ -5690,7 +5784,8 @@
         "1797011372": "offline",
         "1797033845": "online",
         "1797064668": "offline",
-        "1797087058": "online"
+        "1797087058": "online",
+        "1798260815": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -5784,6 +5879,15 @@
       "1792993807": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx2.mydogecoin.fun:60001": {
+          "contact": [
+            {
+              "email": "support@mydogecoin.fun"
+            }
+          ]
+        }
+      },
       "electrumx1.mydogecoin.fun:60001": {
         "1792993807": "online"
       },
@@ -5794,13 +5898,16 @@
         "1792993807": "online"
       },
       "electrumx2.mydogecoin.fun:60001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrumx2.mydogecoin.fun:60002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrumx2.mydogecoin.fun:60003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
@@ -6074,10 +6181,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
@@ -6102,10 +6211,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
@@ -8699,7 +8810,8 @@
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
-        "1797399408": "offline"
+        "1797399408": "offline",
+        "1798260815": "online"
       },
       "https://plasma.drpc.org": {
         "1793026562": "offline"
@@ -8737,10 +8849,12 @@
         "1793312302": "online"
       },
       "electrumx.xpm.systems:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       },
       "electrumx.xpm.systems:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798260815": "offline"
       }
     }
   },
