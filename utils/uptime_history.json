@@ -9,7 +9,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -29,7 +30,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -281,7 +283,8 @@
         "1792993807": "online"
       },
       "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
-        "1797307036": "online"
+        "1797307036": "online",
+        "1798866410": "offline"
       },
       "wss://avalanche.drpc.org": {
         "1792993807": "online",
@@ -383,7 +386,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -403,7 +407,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -866,7 +871,8 @@
         "1795134881": "offline",
         "1795547916": "online",
         "1796473438": "offline",
-        "1796702149": "online"
+        "1796702149": "online",
+        "1798866410": "offline"
       },
       "bitnet.outsidethebox.top:50004": {
         "1792993807": "offline",
@@ -1050,13 +1056,16 @@
         "1792993807": "offline"
       },
       "electrumserver01.globalboost.info:50011": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrumserver01.globalboost.info:50013": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrumserver01.globalboost.info:50014": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrumserver02.globalboost.info:50011": {
         "1792993807": "online"
@@ -1229,6 +1238,34 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum1.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
         "electrum3.btcz.rocks:50002": {
           "contact": [
             {
@@ -1245,22 +1282,28 @@
         }
       },
       "electrum1.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum1.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum3.btcz.rocks:50002": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1798866410": "online"
       },
       "electrum3.btcz.rocks:50004": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1798866410": "online"
       },
       "electrum4.btcz.rocks:50002": {
         "1792993807": "online"
@@ -1857,7 +1900,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -1967,7 +2011,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -2074,7 +2119,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -2094,7 +2140,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -2396,6 +2443,34 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "electrum1.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum1.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
         }
       },
       "dgc-ex-four.ewmci.online:50001": {
@@ -2417,28 +2492,35 @@
         "1792993807": "offline"
       },
       "electrum1.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798866410": "offline"
       },
       "electrum1.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798866410": "offline"
       },
       "electrum2.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798866410": "offline"
       },
       "electrum2.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1798866410": "offline"
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798866410": "online"
       },
       "electrumx.dgc.ewmcx.org:50002": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798866410": "online"
       },
       "electrumx.dgc.ewmcx.org:50003": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798866410": "online"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
@@ -2536,6 +2618,27 @@
     },
     "by_server": {
       "_metadata": {
+        "delecx.twinkykms.com:3339": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3341": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3342": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
         "elecx.kmsoftware.org:3339": {
           "contact": [
             {
@@ -2643,13 +2746,16 @@
         }
       },
       "delecx.twinkykms.com:3339": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "delecx.twinkykms.com:3341": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "delecx.twinkykms.com:3342": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "elecx.kmsoftware.org:3339": {
         "1792993807": "offline"
@@ -2769,7 +2875,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -3044,7 +3151,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -3142,7 +3250,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -3651,7 +3760,8 @@
     "by_server": {
       "electrumx.runonflux.io:50001": {
         "1792993807": "online",
-        "1796490988": "offline"
+        "1796490988": "offline",
+        "1798866410": "online"
       },
       "electrumx.runonflux.io:50004": {
         "1792993807": "offline"
@@ -3744,13 +3854,16 @@
         "1792993807": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -3888,7 +4001,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -3944,7 +4058,8 @@
       "1792993807": "online",
       "1793203949": "offline",
       "1793312302": "online",
-      "1793516861": "offline"
+      "1793516861": "offline",
+      "1798866410": "online"
     },
     "by_server": {
       "_metadata": {
@@ -3988,31 +4103,36 @@
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798866410": "online"
       },
       "electrum.hth.foundation:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798866410": "online"
       },
       "electrum.hth.foundation:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798866410": "online"
       },
       "electrumx.wattxchange.app:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798866410": "online"
       },
       "electrumx.wattxchange.app:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1798866410": "online"
       }
     }
   },
@@ -4085,6 +4205,44 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "il9p.electrumx.transcenders.name:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "InfiniLooP"
+            },
+            {
+              "github": "WikiMin3R"
+            }
+          ]
+        },
+        "il9p.electrumx.transcenders.name:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "InfiniLooP"
+            },
+            {
+              "github": "WikiMin3R"
+            }
+          ]
         }
       },
       "electrum1.getlynx.io:9452": {
@@ -4115,10 +4273,12 @@
         "1792993807": "online"
       },
       "il9p.electrumx.transcenders.name:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "il9p.electrumx.transcenders.name:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -4231,7 +4391,8 @@
     "all": {
       "1792993807": "online",
       "1793553574": "offline",
-      "1793625583": "online"
+      "1793625583": "online",
+      "1798866410": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -4246,6 +4407,26 @@
           ]
         },
         "electrum1.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.kcnxp.com:5104": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4275,6 +4456,26 @@
             }
           ]
         },
+        "electrum2.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.kcnxp.com:5104": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
         "electrum3.kcnxp.com:51002": {
           "contact": [
             {
@@ -4286,6 +4487,16 @@
           ]
         },
         "electrum3.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.kcnxp.com:5102": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4315,6 +4526,26 @@
             }
           ]
         },
+        "electrum4.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum4.kcnxp.com:5104": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
         "electrum5.kcnxp.com:51002": {
           "contact": [
             {
@@ -4326,6 +4557,26 @@
           ]
         },
         "electrum5.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.kcnxp.com:5104": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4347,10 +4598,12 @@
         "1793625583": "online"
       },
       "electrum1.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum1.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4363,10 +4616,12 @@
         "1793625583": "online"
       },
       "electrum2.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4379,7 +4634,8 @@
         "1793625583": "online"
       },
       "electrum3.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.kcnxp.com:5104": {
         "1793906931": "online"
@@ -4395,10 +4651,12 @@
         "1793625583": "online"
       },
       "electrum4.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4411,10 +4669,12 @@
         "1793625583": "online"
       },
       "electrum5.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -4422,7 +4682,8 @@
     "all": {
       "1792993807": "online",
       "1793553574": "offline",
-      "1793625583": "online"
+      "1793625583": "online",
+      "1798866410": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -4437,6 +4698,26 @@
           ]
         },
         "electrum1.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.kcnxp.com:5104": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4466,6 +4747,26 @@
             }
           ]
         },
+        "electrum2.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.kcnxp.com:5104": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
         "electrum3.kcnxp.com:51002": {
           "contact": [
             {
@@ -4477,6 +4778,16 @@
           ]
         },
         "electrum3.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.kcnxp.com:5102": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4506,6 +4817,26 @@
             }
           ]
         },
+        "electrum4.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum4.kcnxp.com:5104": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
         "electrum5.kcnxp.com:51002": {
           "contact": [
             {
@@ -4517,6 +4848,26 @@
           ]
         },
         "electrum5.kcnxp.com:51004": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.kcnxp.com:5102": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.kcnxp.com:5104": {
           "contact": [
             {
               "email": "jaybitron@gmail.com"
@@ -4538,10 +4889,12 @@
         "1793625583": "online"
       },
       "electrum1.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum1.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4554,10 +4907,12 @@
         "1793625583": "online"
       },
       "electrum2.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4570,7 +4925,8 @@
         "1793625583": "online"
       },
       "electrum3.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.kcnxp.com:5104": {
         "1793906931": "online"
@@ -4586,10 +4942,12 @@
         "1793625583": "online"
       },
       "electrum4.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.kcnxp.com:51002": {
         "1792993807": "online",
@@ -4602,10 +4960,12 @@
         "1793625583": "online"
       },
       "electrum5.kcnxp.com:5102": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.kcnxp.com:5104": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -4619,7 +4979,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -4980,9 +5341,102 @@
   },
   "LCN": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1798866410": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "electrum1.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum4.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        }
+      },
       "electrum1.lcnxp.com:52002": {
         "1792993807": "online"
       },
@@ -4990,10 +5444,12 @@
         "1792993807": "online"
       },
       "electrum1.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum1.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5002,10 +5458,12 @@
         "1792993807": "online"
       },
       "electrum2.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5014,10 +5472,12 @@
         "1792993807": "online"
       },
       "electrum3.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5026,7 +5486,8 @@
         "1792993807": "online"
       },
       "electrum4.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.lcnxp.com:5204": {
         "1793906931": "online"
@@ -5038,18 +5499,113 @@
         "1792993807": "online"
       },
       "electrum5.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       }
     }
   },
   "LCN-segwit": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1798866410": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "electrum1.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum1.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum2.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum3.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum4.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.lcnxp.com:5202": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        },
+        "electrum5.lcnxp.com:5204": {
+          "contact": [
+            {
+              "email": "jaybitron@gmail.com"
+            },
+            {
+              "discord": "jaybitron"
+            }
+          ]
+        }
+      },
       "electrum1.lcnxp.com:52002": {
         "1792993807": "online"
       },
@@ -5057,10 +5613,12 @@
         "1792993807": "online"
       },
       "electrum1.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum1.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5069,10 +5627,12 @@
         "1792993807": "online"
       },
       "electrum2.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum2.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5081,10 +5641,12 @@
         "1792993807": "online"
       },
       "electrum3.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum3.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.lcnxp.com:52002": {
         "1792993807": "online"
@@ -5093,7 +5655,8 @@
         "1792993807": "online"
       },
       "electrum4.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum4.lcnxp.com:5204": {
         "1793906931": "online"
@@ -5105,10 +5668,12 @@
         "1792993807": "online"
       },
       "electrum5.lcnxp.com:5202": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       },
       "electrum5.lcnxp.com:5204": {
-        "1793906931": "online"
+        "1793906931": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -5122,7 +5687,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -5281,7 +5847,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -5529,7 +6096,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -5683,7 +6251,8 @@
       "https://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1798866410": "offline"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -5702,7 +6271,8 @@
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1798866410": "offline"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -5806,20 +6376,25 @@
   },
   "NAV": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1798866410": "offline"
     },
     "by_server": {
       "electrum2.nav.community:40002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.nav.community:40004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum3.nav.community:40002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum3.nav.community:40004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum4.nav.community:40002": {
         "1792993807": "offline"
@@ -5911,7 +6486,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -6074,10 +6650,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -6102,10 +6680,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -6122,20 +6702,103 @@
   },
   "NVC": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1798866410": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "electrumx.nvc.ewmcx.org:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "electrumx.nvc.ewmcx.org:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "failover.nvc.ewmcx.biz:50002": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        },
+        "failover.nvc.ewmcx.biz:50003": {
+          "contact": [
+            {
+              "email": "coins@ewmci.com"
+            },
+            {
+              "discord": "[CryptoStan]#9341"
+            },
+            {
+              "twitter": "EwmciL"
+            },
+            {
+              "reddit": "NovacoinCommunity"
+            },
+            {
+              "github": "novacoin-project"
+            }
+          ]
+        }
+      },
       "electrumx.nvc.ewmcx.org:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrumx.nvc.ewmcx.org:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "failover.nvc.ewmcx.biz:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "failover.nvc.ewmcx.biz:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       }
     }
   },
@@ -6574,7 +7237,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -6983,6 +7647,46 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.runebase.io:50001": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50001": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50002": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
+        "electrum2.runebase.io:50004": {
+          "contact": [
+            {
+              "email": "support@runebase.io"
+            },
+            {
+              "discord": "Bago#7842"
+            }
+          ]
+        },
         "electrum4.runebase.io:50001": {
           "contact": [
             {
@@ -7015,16 +7719,20 @@
         }
       },
       "electrum1.runebase.io:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.runebase.io:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.runebase.io:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum2.runebase.io:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "electrum3.runebase.io:50001": {
         "1792993807": "online"
@@ -7123,7 +7831,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -7159,7 +7868,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -7179,7 +7889,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -7671,7 +8382,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -7798,7 +8510,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -7866,7 +8579,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -8006,7 +8720,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
@@ -8699,7 +9414,8 @@
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
-        "1797399408": "offline"
+        "1797399408": "offline",
+        "1798866410": "online"
       },
       "https://plasma.drpc.org": {
         "1793026562": "offline"
@@ -8905,7 +9621,8 @@
         "1797239628": "online"
       },
       "https://kcc-rpc.com": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798866410": "offline"
       },
       "https://kcs-mainnet.gateway.tatum.io": {
         "1796702149": "online"
