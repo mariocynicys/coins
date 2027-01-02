@@ -218,9 +218,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -664,9 +661,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -3289,9 +3283,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -3756,9 +3747,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -4963,15 +4951,6 @@
                 "contact": [
                     {
                         "discord": "nucash"
-                    }
-                ]
-            },
-            {
-                "url": "bitnet.outsidethebox.top:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "def#4726"
                     }
                 ]
             },
@@ -6493,18 +6472,6 @@
         },
         "electrum": [
             {
-                "url": "electrumserver01.globalboost.info:50011",
-                "protocol": "TCP"
-            },
-            {
-                "url": "electrumserver01.globalboost.info:50013",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrumserver01.globalboost.info:50014",
-                "protocol": "SSL"
-            },
-            {
                 "url": "electrumserver02.globalboost.info:50011",
                 "protocol": "TCP"
             },
@@ -7050,38 +7017,20 @@
         "derivation_path": "m/44'/177'",
         "electrum": [
             {
-                "url": "electrum1.btcz.rocks:50002",
+                "url": "electrum3.btcz.rocks:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
             {
-                "url": "electrum1.btcz.rocks:50004",
+                "url": "electrum3.btcz.rocks:50004",
                 "protocol": "WSS",
                 "contact": [
                     {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.btcz.rocks:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "517255090633965586"
+                        "discord": "426842722436120577"
                     }
                 ]
             },
@@ -9453,9 +9402,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -9902,9 +9848,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -10108,9 +10051,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -10513,9 +10453,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -11641,40 +11578,16 @@
         "derivation_path": "m/44'/18'",
         "electrum": [
             {
-                "url": "electrum1.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50001",
+                "protocol": "TCP"
             },
             {
-                "url": "electrum1.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50002",
+                "protocol": "SSL"
             },
             {
-                "url": "electrum2.getlynx.io:8002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
+                "url": "electrumx.dgc.ewmcx.org:50003",
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -12322,33 +12235,6 @@
         },
         "electrum": [
             {
-                "url": "delecx.twinkykms.com:3339",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "discord": "405102339612082177"
-                    }
-                ]
-            },
-            {
-                "url": "delecx.twinkykms.com:3341",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "405102339612082177"
-                    }
-                ]
-            },
-            {
-                "url": "delecx.twinkykms.com:3342",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "405102339612082177"
-                    }
-                ]
-            },
-            {
                 "url": "elecx1.dingocoin.com:3339",
                 "protocol": "TCP",
                 "contact": [
@@ -12733,9 +12619,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -14279,9 +14162,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -14857,9 +14737,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -17477,6 +17354,10 @@
         },
         "electrum": [
             {
+                "url": "electrumx.runonflux.io:50001",
+                "protocol": "TCP"
+            },
+            {
                 "url": "electrumx2.runonflux.io:50001",
                 "protocol": "TCP"
             }
@@ -18694,18 +18575,6 @@
             },
             {
                 "url": "electrum1.netseed.net:50003",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrum2.netseed.net:50001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "electrum2.netseed.net:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.netseed.net:50003",
                 "protocol": "WSS"
             }
         ],
@@ -20216,9 +20085,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -20872,8 +20738,53 @@
             "github": "https://github.com/HTHcoin/helpthehomelesscoin",
             "homepage": "https://hth.foundation"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "electrum.hth.foundation:50001",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "electrum.hth.foundation:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrum.hth.foundation:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "HYPE": {
@@ -21205,48 +21116,6 @@
             },
             {
                 "url": "il8p.electrumx.transcenders.name:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "InfiniLooP"
-                    },
-                    {
-                        "github": "WikiMin3R"
-                    }
-                ]
-            },
-            {
-                "url": "il9p.electrumx.transcenders.name:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "InfiniLooP"
-                    },
-                    {
-                        "github": "WikiMin3R"
-                    }
-                ]
-            },
-            {
-                "url": "il9p.electrumx.transcenders.name:50003",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -22292,128 +22161,8 @@
             "github": "https://github.com/kylacoin/kylacoin",
             "homepage": "https://kylacoin.com"
         },
-        "electrum": [
-            {
-                "url": "electrum1.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum1.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "KCN-segwit": {
@@ -22457,128 +22206,8 @@
             "github": "https://github.com/kylacoin/kylacoin",
             "homepage": "https://kylacoin.com"
         },
-        "electrum": [
-            {
-                "url": "electrum1.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum1.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.kcnxp.com:5102",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.kcnxp.com:5104",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "KCN-BEP20": {
@@ -22686,9 +22315,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -23928,128 +23554,8 @@
             "github": "https://github.com/lyncoin/lyncoin",
             "homepage": "https://lyncoin.com"
         },
-        "electrum": [
-            {
-                "url": "electrum1.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum1.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "LCN-segwit": {
@@ -24093,128 +23599,8 @@
             "github": "https://github.com/lyncoin/lyncoin",
             "homepage": "https://lyncoin.com"
         },
-        "electrum": [
-            {
-                "url": "electrum1.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum1.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum3.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum4.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.lcnxp.com:5202",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            },
-            {
-                "url": "electrum5.lcnxp.com:5204",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "jaybitron@gmail.com"
-                    },
-                    {
-                        "discord": "jaybitron"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "LCN-BEP20": {
@@ -24784,9 +24170,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -25947,9 +25330,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -27541,9 +26921,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -28359,10 +27736,6 @@
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://moonriver.drpc.org",
-                "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
                 "url": "https://rpc.api.moonriver.moonbeam.network",
                 "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
@@ -28450,24 +27823,8 @@
             "chain_variant": "BTC"
         },
         "derivation_path": "m/44'/130'",
-        "electrum": [
-            {
-                "url": "electrum2.nav.community:40002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.nav.community:40004",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrum3.nav.community:40002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum3.nav.community:40004",
-                "protocol": "WSS"
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "NAV-BEP20": {
@@ -28898,9 +28255,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -29253,15 +28607,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:30052",
                 "protocol": "WSS"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -29326,15 +28671,6 @@
             {
                 "url": "nmc.electrum2.cipig.net:30052",
                 "protocol": "WSS"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "nmc2.bitcoins.sk:57002",
-                "protocol": "SSL",
-                "disable_cert_verification": true
             }
         ],
         "explorer_block_url": "block/"
@@ -29372,92 +28708,8 @@
             "type": "UTXO"
         },
         "derivation_path": "m/44'/50'",
-        "electrum": [
-            {
-                "url": "electrumx.nvc.ewmcx.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "electrumx.nvc.ewmcx.org:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "failover.nvc.ewmcx.biz:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "failover.nvc.ewmcx.biz:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "NVC-BEP20": {
@@ -32357,9 +31609,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -33047,9 +32296,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -35291,54 +34537,6 @@
         },
         "electrum": [
             {
-                "url": "electrum1.runebase.io:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50001",
-                "protocol": "TCP",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.runebase.io:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
-            {
                 "url": "electrum3.runebase.io:50001",
                 "protocol": "TCP",
                 "contact": [
@@ -36203,9 +35401,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -37190,9 +36385,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -39794,9 +38986,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -40492,9 +39681,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -41078,9 +40264,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -42564,9 +41747,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -46239,6 +45419,10 @@
                 "url": "https://9745.rpc.thirdweb.com"
             },
             {
+                "url": "https://plasma.api.onfinality.io/public",
+                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://plasma.gateway.tenderly.co"
             },
             {
@@ -47449,9 +46633,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
